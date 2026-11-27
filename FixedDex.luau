@@ -14647,7 +14647,7 @@ Main = (function()
 	end
 	
 	local Params = {
-		RepoURL = "https://raw.githubusercontent.com/rbxlx/UniversalSynSaveInstance/main/",
+		RepoURL = "https://raw.githubusercontent.com/rbxScriptHub2/UniversalSynSaveInstance/main/",
 		SSI = "saveinstance",
 	}
 	local synsaveinstance = loadstring(oldgame:HttpGet(Params.RepoURL .. Params.SSI .. ".luau", true), Params.SSI)()
