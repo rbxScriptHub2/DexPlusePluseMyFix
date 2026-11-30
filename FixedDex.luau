@@ -14396,7 +14396,7 @@ Main = (function()
 	end
 	
 	Main.LoadGCBypass = function()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/secretisadev/Babyhamsta_Backup/refs/heads/main/Universal/Bypasses.lua", true))()
+		loadstring(game:HttpGet("https://github.com/rbxScriptHub2/DexPlusePluseMyFix/raw/refs/heads/main/Bypasses.lua", true))()
 	end]]
 	
 	Main.GetRandomString = function()
